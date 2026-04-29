@@ -4,7 +4,7 @@ A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This is CURD Operations in Local DataBase(SQLite database) where there is we can add task, veiw task,edit task and delete task.
 
 A few resources to get you started if this is your first Flutter project:
 
